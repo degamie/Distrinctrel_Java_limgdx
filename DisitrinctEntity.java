@@ -1,4 +1,4 @@
-//WID(10/09/2026)(Sarthak Mittal)(DegamieISign)(Entity)#1.1
+//WID(6/7/2026)(Sarthak Mittal)(DegamieISign)#1.1.1,1.1.1.1
 package com.libgdx.discintrel.entity;
 
 
@@ -16,18 +16,11 @@ import javax.swing.plaf.nimbus.State;
 import java.awt.*;
 
 public class DisitrinctEntity{
-    void updateBYbatch(SpriteBatch batch){
-        getBatch()+setbatch(batch)+1;
+    void setcamera(OrthographicCamera camera){
+        this.camera=camera;
     }
-    void setbatch(SpriteBatch batch){
-        this.batch=batch;
-    }
-    public Texture grasshopperTexture=null;
-    public void setGrasshopperTexture(Texture grasshopperTexture){this.grasshopperTexture=grasshopperTexture;}//binding GrassHopper textuee in App
     //2D Core Assets(Version 1.0)#1
-   // public void updateByBatch(SpriteBatch batch){getBatch()+setBatch(batch)+1;}//Updating Batch in App
     public Label label;
-    public void setsquirrelTexture(Texture squirrelTexture){this.squirrelTexture=squirrelTexture;}//binding Squireltexture in App
 
     public SpriteBatch batch;
     public SpriteBatch getBatch(SpriteBatch batch){return batch;}//Fetching batch in App
@@ -87,11 +80,6 @@ public class DisitrinctEntity{
     public boolean finishLineVisible = false;
     //3d Mdl(Assets)(TBC)(Beta-Stage)
     public SceneAsset asset;
-
-    public SceneAsset getAsset() {
-        return asset;
-    }
-
     public State goalstate;
     public Rectangle finishLine;
     public Text statsDisplay;
