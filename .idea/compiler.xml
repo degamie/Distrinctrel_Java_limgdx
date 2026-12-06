@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="CompilerConfiguration">
+    <annotationProcessing>
+      <profile name="Maven default annotation processors profile" enabled="true">
+        <sourceOutputDir name="target/generated-sources/annotations" />
+        <sourceTestOutputDir name="target/generated-test-sources/test-annotations" />
+        <outputRelativeToContentRoot value="true" />
+        <module name="core" />
+        <module name="shared" />
+        <module name="lwjgl2" />
+        <module name="lwjgl3 (1)" />
+      </profile>
+    </annotationProcessing>
+    <bytecodeTargetLevel>
+      <module name="Districtrel_limgdx" target="1.5" />
+      <module name="limgdx.core" target="11" />
+      <module name="limgdx.core.main" target="11" />
+      <module name="limgdx.core.test" target="11" />
+      <module name="limgdx.lwjgl3" target="11" />
+      <module name="limgdx.lwjgl3.main" target="11" />
+      <module name="limgdx.lwjgl3.test" target="11" />
+      <module name="limgdx.shared" target="11" />
+      <module name="limgdx.shared.main" target="11" />
+      <module name="limgdx.shared.test" target="11" />
+    </bytecodeTargetLevel>
+  </component>
+</project>
