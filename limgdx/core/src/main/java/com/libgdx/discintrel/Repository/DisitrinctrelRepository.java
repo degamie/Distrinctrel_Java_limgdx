@@ -1,4 +1,4 @@
-////WID(03/04/2026)(Sarthak Mittal)#1.1.1.1.1.1.1,1.1/1
+////WID(07/12/2026)(Sarthak Mittal)(Repository)
 package com.libgdx.discintrel.Repository;
 
 import com.badlogic.gdx.math.Rectangle;
@@ -36,6 +36,7 @@ public interface DisitrinctrelRepository  {
 
     void showfinishLine();
 
+    void updatelevel();
     public void nextlevel();
     public void showFinishLine();
     public void resetnut(Rectangle nut);
