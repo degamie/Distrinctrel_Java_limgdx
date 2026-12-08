@@ -7,7 +7,7 @@ import org.lwjgl.glfw.GLFW;
 import com.distrinctrel.game.discintrel.Main;
 
 /** Launches the desktop (LWJGL3) application. */
-public class Lwjgl3Launcher {
+public class Lwjgl3Launcher extends Main {
     public static void main(String[] args) {
         if (StartupHelper.startNewJvmIfRequired()) return; // This handles macOS support and helps on Windows.
 

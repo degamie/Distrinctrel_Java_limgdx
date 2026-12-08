@@ -2,11 +2,49 @@
 package com.distrinctrel.game.discintrel.Controller;
 
 import com.badlogic.gdx.scenes.scene2d.Stage;
-import com.libgdx.discintrel.Service.DistcintrelService;
+import com.distrinctrel.game.discintrel.Service.DistcintrelService;
 
-public interface DistrinctrelController {
+
+public class  DistrinctrelController extends DistcintrelService {
     public DistcintrelService distrinctrelService=new DistcintrelService();
-    public void updatelogic(float delta);
-    void create();
+//    public void updatelogic(float delta);
+    @Override
+    public void create(){
+        distrinctrelService.create();
+    }
+    @Override
+    public void updateLogic(float delta){
+        distrinctrelService.updateLogic(delta);
+    }
+    @Override
+    public void nextLevel() {
+        distrinctrelService.create();
+    }
+    @Override
+    public void resize(int width, int height) {
+        distrinctrelService.resize(width,height);
+    }
+    @Override
+    public void pause() {
+        distrinctrelService.pause();
+    }
+    @Override
+    public void resume() {
+        distrinctrelService.resume();
+    }
+
+
+    @Override
+    public void dispose() {
+        distrinctrelService.dispose();
+    }
 
 }
+
+
+
+//    @Override
+//    public void resetNut() {
+//        distrinctrelService.();
+//    }
+

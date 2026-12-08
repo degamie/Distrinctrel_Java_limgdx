@@ -11,6 +11,7 @@ import com.distrinctrel.game.discintrel.Main;
 
 public class Attributes {
     Main main;
+    void setMain(Main main){this.main=main;}
     public Texture backgroundTexture = new Texture(Gdx.files.internal("distrinctrel_background.jpeg"));;
     public SpriteBatch batch;
     public OrthographicCamera camera;

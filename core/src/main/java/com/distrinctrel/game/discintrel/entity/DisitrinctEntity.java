@@ -1,4 +1,4 @@
-//WID(3/4/2026)(Sarthak Mittal)(DegamieISign)#1.1.1,1.1.1.1
+//WID(8/12/2026)(Sarthak Mittal)(DegamieISign)(Entityclass)
 package com.distrinctrel.game.discintrel.entity;
 
 
@@ -18,6 +18,7 @@ import java.awt.*;
 
 
 public class DisitrinctEntity{
+    DisitrinctEntity entity=new DisitrinctEntity();
     //2D Core Assets(Version 1.0)#1
     public Label label;
 

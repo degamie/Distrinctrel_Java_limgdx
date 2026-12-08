@@ -1,5 +1,5 @@
 // WID (03/04/2026) - Districtrel game loop and gameplay service
-package com.libgdx.discintrel.Service;
+package com.distrinctrel.game.discintrel.Service;
 
 import com.badlogic.gdx.ApplicationListener;
 import com.badlogic.gdx.Gdx;
@@ -20,7 +20,7 @@ import com.libgdx.discintrel.util.SfxManager;
  * disposed on the LibGDX application thread. */
 public class DistcintrelService implements ApplicationListener {
     private static final String BACKGROUND_PATH = "distrinctrel_background.jpeg";
-    private static final String SQUIRREL_PATH = "mdl/sprites/Squirel_img.png";
+    private static final String SQUIRREL_PATH = "assets/mdl/sprites/Squirel_img.png";
     private static final String NUT_PATH = "mdl/sprites/nuts.jpg";
     private static final int NUTS_TO_COLLECT = 5;
 

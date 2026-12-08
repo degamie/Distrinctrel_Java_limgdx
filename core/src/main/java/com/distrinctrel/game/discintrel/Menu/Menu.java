@@ -1,5 +1,5 @@
 //WID(03/04/2026)(Sarthak Mittal)#1.1.1.1.1.1.1.1.1.1.1.1.1
-package com.libgdx.discintrel.Menu;
+package com.distrinctrel.game.discintrel.Menu;
 
 import com.badlogic.gdx.Gdx;
 import com.badlogic.gdx.Screen;
@@ -10,7 +10,8 @@ import com.badlogic.gdx.scenes.scene2d.ui.Table;
 import com.badlogic.gdx.scenes.scene2d.ui.TextButton;
 import com.badlogic.gdx.scenes.scene2d.utils.ChangeListener;
 import com.badlogic.gdx.utils.viewport.ScreenViewport;
-import com.libgdx.discintrel.Service.DistcintrelService;
+import com.distrinctrel.game.discintrel.Service.DistcintrelService;
+//import com.libgdx.discintrel.Service.DistcintrelService;
 
 public class Menu implements Screen {
     public DistcintrelService service;
