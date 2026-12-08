@@ -18,7 +18,7 @@ import java.awt.*;
 
 
 public class DisitrinctEntity{
-    DisitrinctEntity entity=new DisitrinctEntity();
+//    DisitrinctEntity entityc=new DisitrinctEntity();
     //2D Core Assets(Version 1.0)#1
     public Label label;
 

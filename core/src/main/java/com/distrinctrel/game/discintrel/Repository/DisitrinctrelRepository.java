@@ -1,5 +1,5 @@
-////WID(07/12/2026)(Sarthak Mittal)(Repository)
-package com.libgdx.discintrel.Repository;
+////WID(8/12/2026)(Sarthak Mittal)(Repository)
+package com.distrinctrel.game.discintrel.Repository;
 
 import com.badlogic.gdx.math.Rectangle;
 import com.badlogic.gdx.scenes.scene2d.Stage;
@@ -27,7 +27,7 @@ import javax.swing.*;
 //import java.net.URL;
 //import java.util.HashSet;
 //import java.util.Set;
-public interface DisitrinctrelRepository  {
+public interface DisitrinctrelRepository extends DisitrinctEntity  {
     public DisitrinctEntity entity = null;
 //public interface DisitrinctrelRepository extends DisitrinctEntity {
     public void update();

@@ -1,4 +1,4 @@
-// WID (03/04/2026) - Districtrel game loop and gameplay service
+// WID (8/12/2026) - Districtrel(Service(class))(logic)
 package com.distrinctrel.game.discintrel.Service;
 
 import com.badlogic.gdx.ApplicationListener;
@@ -14,14 +14,14 @@ import com.badlogic.gdx.graphics.g2d.Sprite;
 import com.badlogic.gdx.graphics.g2d.SpriteBatch;
 import com.badlogic.gdx.math.MathUtils;
 import com.badlogic.gdx.math.Vector2;
+import com.distrinctrel.game.discintrel.util.Attributes;
 import com.libgdx.discintrel.util.SfxManager;
 
 /** Main 2D game loop. All graphics and audio resources are created and
  * disposed on the LibGDX application thread. */
-public class DistcintrelService implements ApplicationListener {
-    private static final String BACKGROUND_PATH = "distrinctrel_background.jpeg";
-    private static final String SQUIRREL_PATH = "assets/mdl/sprites/Squirel_img.png";
-    private static final String NUT_PATH = "mdl/sprites/nuts.jpg";
+public class DistcintrelService  extends Attributes implements ApplicationListener{
+   Attributes attributes=new Attributes();
+
     private static final int NUTS_TO_COLLECT = 5;
 
     private final SfxManager sfxManager = new SfxManager();
@@ -49,9 +49,9 @@ public class DistcintrelService implements ApplicationListener {
         font.setColor(Color.WHITE);
         font.getData().setScale(1.35f);
 
-        backgroundTexture = loadTexture(BACKGROUND_PATH);
-        squirrelTexture = loadTexture(SQUIRREL_PATH);
-        nutTexture = loadTexture(NUT_PATH);
+        backgroundTexture = loadTexture(attributes.BACKGROUND_PATH);
+        squirrelTexture = loadTexture(attributes.SQUIRREL_PATH);
+        nutTexture = loadTexture(attributes.NUT_PATH);
 
         backgroundSprite = new Sprite(backgroundTexture);
         squirrelSprite = new Sprite(squirrelTexture);

@@ -10,6 +10,9 @@ import com.badlogic.gdx.graphics.g2d.SpriteBatch;
 import com.distrinctrel.game.discintrel.Main;
 
 public class Attributes {
+    public static final String BACKGROUND_PATH = "distrinctrel_background.jpeg";
+    public static final String SQUIRREL_PATH = "assets/mdl/sprites/Squirel_img.png";
+    public static final String NUT_PATH = "mdl/sprites/nuts.jpg";
     Main main;
     void setMain(Main main){this.main=main;}
     public Texture backgroundTexture = new Texture(Gdx.files.internal("distrinctrel_background.jpeg"));;
