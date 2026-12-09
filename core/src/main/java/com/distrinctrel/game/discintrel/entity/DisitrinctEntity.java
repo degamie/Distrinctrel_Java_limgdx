@@ -1,4 +1,4 @@
-//WID(8/12/2026)(Sarthak Mittal)(DegamieISign)(Entityclass)
+//WID(9/12/2026)(Sarthak Mittal)(DegamieISign)(Entityclass)
 package com.distrinctrel.game.discintrel.entity;
 
 
@@ -21,6 +21,9 @@ public class DisitrinctEntity{
 //    DisitrinctEntity entityc=new DisitrinctEntity();
     //2D Core Assets(Version 1.0)#1
     public Label label;
+    void setbatch(SpriteBatch batch){
+        this.batch=batch;
+    }
 
     public SpriteBatch batch;
     public SpriteBatch getBatch(SpriteBatch batch){return batch;}//Fetching batch in App
