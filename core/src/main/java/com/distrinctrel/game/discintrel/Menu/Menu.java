@@ -13,7 +13,7 @@ import com.badlogic.gdx.utils.viewport.ScreenViewport;
 import com.distrinctrel.game.discintrel.Service.DistcintrelService;
 //import com.libgdx.discintrel.Service.DistcintrelService;
 
-public class Menu implements Screen {
+public class Menu{
     public DistcintrelService service;
     public final Stage stage=null;
 public Skin skin;
@@ -43,40 +43,7 @@ public Menu(Stage stage) {
     public Menu menu;
     public void setMenu(Menu menu){this.menu=menu;}
 
-    @Override
-    public void show() {
 
-    }
-
-    @Override
-    public void render(float delta) {
-
-    }
-
-    @Override
-    public void resize(int width, int height) {
-
-    }
-
-    @Override
-    public void pause() {
-
-    }
-
-    @Override
-    public void resume() {
-
-    }
-
-    @Override
-    public void hide() {
-
-    }
-
-    @Override
-    public void dispose() {
-
-    }
 }
 //    public   Menu fileMenu=new Menu("fileMenu");
 //    fileMenu.getItems().addAll(openItem, saveItem);

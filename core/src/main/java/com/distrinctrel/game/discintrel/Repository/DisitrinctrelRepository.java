@@ -27,8 +27,9 @@ import javax.swing.*;
 //import java.net.URL;
 //import java.util.HashSet;
 //import java.util.Set;
-public interface DisitrinctrelRepository extends DisitrinctEntity  {
-    public DisitrinctEntity entity = null;
+public interface DisitrinctrelRepository  {
+
+    public DisitrinctEntity entity = new DisitrinctEntity();
 //public interface DisitrinctrelRepository extends DisitrinctEntity {
     public void update();
 

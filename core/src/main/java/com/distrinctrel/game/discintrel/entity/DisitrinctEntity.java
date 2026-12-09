@@ -107,13 +107,13 @@ public class DisitrinctEntity{
    // public static void setActiveKeys(Set<KeyCode> activeKeys){activeKeys=activeKeys;}
     public Group nut;
 
-    public DisitrinctEntity(Group nut, Rectangle finishLine, Text statsDisplay, Group nest, Group squirel, Group stem, Group leafModel, DisitrinctEntity disitrinctEntity, DisitrinctEntity e, int score, float  speed , int level) {
+    public DisitrinctEntity() {
         this.nut = nut;
         this.finishLine = finishLine;
         this.statsDisplay = statsDisplay;
         this.nest = nest;
-        Squirel = squirel;
-        Stem = stem;
+        this.Squirel = Squirel;
+        this.Stem=Stem;
         this.leafModel = leafModel;
 //        this.disitrinctEntity = disitrinctEntity;
 //        this.e = e;
