@@ -1,4 +1,4 @@
-//WID(10/12/2026)(Distrinctrel(FirstScreen))
+//WID(10/12/2026)(Distrinctrel(FirstScreen))(Implementation)
 package com.distrinctrel.game.discintrel;
 
 import com.badlogic.gdx.Screen;
@@ -7,17 +7,17 @@ import com.badlogic.gdx.Screen;
 public class FirstScreen  extends Main implements Screen{
     Main main;
     public FirstScreen() {
-        main.create();
+        this.main=main;
     }
 
     @Override
     public void show() {
-        // Prepare your screen here.
+        main.create();
     }
 
     @Override
     public void render(float delta) {
-        // Draw your screen here. "delta" is the time since last render in seconds.
+      main.render();
     }
 
     @Override
@@ -36,7 +36,7 @@ public class FirstScreen  extends Main implements Screen{
 
     @Override
     public void resume() {
-        // Invoked when your application is resumed after pause.
+        main.resume();
     }
 
     @Override
@@ -46,6 +46,6 @@ public class FirstScreen  extends Main implements Screen{
 
     @Override
     public void dispose() {
-        // Destroy screen's assets here.
+     main.dispose();
     }
 }

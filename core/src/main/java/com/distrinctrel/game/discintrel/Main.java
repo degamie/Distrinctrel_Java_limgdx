@@ -1,8 +1,7 @@
+//WID(10/12/2026)(Sarthak Mittal(Main app)
 package com.distrinctrel.game.discintrel;
 
 import com.badlogic.gdx.ApplicationAdapter;
-import com.badlogic.gdx.Game;
-import com.badlogic.gdx.scenes.scene2d.Stage;
 import com.distrinctrel.game.discintrel.Controller.DistrinctrelController;
 //import com.libgdx.discintrel.Service.DistcintrelService;
 
@@ -11,7 +10,7 @@ import com.distrinctrel.game.discintrel.Controller.DistrinctrelController;
 /** {@link com.badlogic.gdx.ApplicationListener} implementation shared by all platforms. */
 //public class Main extends Game   {
 public class Main extends ApplicationAdapter{
-    DistrinctrelController controller=new DistrinctrelController();
+    DistrinctrelController controller;
 
 //    DistcintrelController.create();
     @Override
