@@ -1,4 +1,4 @@
-//WID(7/12/2026)(Sarthak Mittal)(Degamiesign)(Attributes)
+//WID(10/12/2026)(Sarthak Mittal)(Degamiesign)(Attributes)
 package com.distrinctrel.game.discintrel.util;
 
 import com.badlogic.gdx.Gdx;
@@ -21,6 +21,9 @@ public class Attributes {
     public Texture backgroundTexture = new Texture(Gdx.files.internal("assets/distrinctrel_background.jpeg"));
     public SpriteBatch batch;
     public OrthographicCamera camera;
+    void setspeed(int speed){
+        this.speed=speed;
+    }
 
     // Sprites & Textures
     public Texture squirrelTexture, nutTexture;
