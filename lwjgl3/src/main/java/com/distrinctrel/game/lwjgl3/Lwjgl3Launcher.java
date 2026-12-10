@@ -1,13 +1,21 @@
 package com.distrinctrel.game.lwjgl3;
 
+import com.badlogic.gdx.ApplicationListener;
 import com.badlogic.gdx.backends.lwjgl3.Lwjgl3Application;
 import com.badlogic.gdx.backends.lwjgl3.Lwjgl3ApplicationConfiguration;
 import com.badlogic.gdx.scenes.scene2d.utils.UIUtils;
+import com.distrinctrel.game.discintrel.Controller.DistrinctrelController;
+import com.distrinctrel.game.discintrel.Service.DistcintrelService;
 import org.lwjgl.glfw.GLFW;
 import com.distrinctrel.game.discintrel.Main;
 
 /** Launches the desktop (LWJGL3) application. */
-public class Lwjgl3Launcher extends Main {
+public class Lwjgl3Launcher extends Main  {
+//public class Lwjgl3Launcher extends DistrinctrelController {
+//    public Lwjgl3Launcher(DistcintrelService distrinctrelService) {
+//        super(distrinctrelService);
+//    }
+
     public static void main(String[] args) {
         if (StartupHelper.startNewJvmIfRequired()) return; // This handles macOS support and helps on Windows.
 
@@ -27,6 +35,9 @@ public class Lwjgl3Launcher extends Main {
     private static Lwjgl3Application createApplication() {
         return new Lwjgl3Application(new Main(), getDefaultConfiguration());
     }
+
+//         return new Lwjgl3Application(new DistrinctrelController(),getDefaultConfiguration());
+
 
     private static Lwjgl3ApplicationConfiguration getDefaultConfiguration() {
         Lwjgl3ApplicationConfiguration configuration = new Lwjgl3ApplicationConfiguration();

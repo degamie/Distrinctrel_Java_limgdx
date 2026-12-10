@@ -18,7 +18,7 @@ public class Attributes {
     public static final String NUT_PATH = "mdl/sprites/nuts.jpg";
     Main main;
     void setMain(Main main){this.main=main;}
-    public Texture backgroundTexture = new Texture(Gdx.files.internal("assets/distrinctrel_background.jpeg"));
+    public Texture backgroundTexture = new Texture(Gdx.files.internal("distrinctrel_background.jpeg"));
     public SpriteBatch batch;
     public OrthographicCamera camera;
     void setspeed(int speed){

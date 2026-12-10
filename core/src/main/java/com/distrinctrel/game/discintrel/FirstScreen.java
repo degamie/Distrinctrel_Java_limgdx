@@ -31,7 +31,7 @@ public class FirstScreen  extends Main implements Screen{
 
     @Override
     public void pause() {
-        // Invoked when your application is paused.
+      main.pause();
     }
 
     @Override

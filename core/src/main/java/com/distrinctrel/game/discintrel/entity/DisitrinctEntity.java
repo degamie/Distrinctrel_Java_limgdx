@@ -1,4 +1,4 @@
-//WID(9/12/2026)(Sarthak Mittal)(DegamieISign)(Entityclass)
+//WID(10/12/2026)(Sarthak Mittal)(DegamieISign)(Entityclass)
 package com.distrinctrel.game.discintrel.entity;
 
 
@@ -96,8 +96,11 @@ public class DisitrinctEntity{
 //    public int score = 0;
 //    public float  speed  = 3.0;
 //    public int level = 1;
-    public final int GOAL_SCORE = 5;
+    public int GOAL_SCORE = 5;
     public Stage stage;
+    void setGOAL_SCORE(int GOAL_SCORE){
+        this.GOAL_SCORE=GOAL_SCORE;
+    }
     public Stage getStage() {
         return stage;
     }

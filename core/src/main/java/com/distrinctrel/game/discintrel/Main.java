@@ -10,7 +10,11 @@ import com.distrinctrel.game.discintrel.Controller.DistrinctrelController;
 /** {@link com.badlogic.gdx.ApplicationListener} implementation shared by all platforms. */
 //public class Main extends Game   {
 public class Main extends ApplicationAdapter{
+//public class Main extends DistrinctrelController{
     DistrinctrelController controller;
+//    public Main(){
+//        this.controller=controller;
+//    }
 
 //    DistcintrelController.create();
     @Override
@@ -23,7 +27,6 @@ public class Main extends ApplicationAdapter{
 //    public void setScreen(FirstScreen firstScreen) {
 //        this.firstScreen=firstScreen;
 //    }
-
     public void updateLogic(float delta) {
         controller.updateLogic(delta);
     }

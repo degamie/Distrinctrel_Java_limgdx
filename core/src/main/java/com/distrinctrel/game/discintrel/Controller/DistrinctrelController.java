@@ -1,16 +1,22 @@
 // WID (9/12/2026) - Districtrel desktop game controller(Class)
 package com.distrinctrel.game.discintrel.Controller;
 
+import com.badlogic.gdx.ApplicationListener;
 import com.badlogic.gdx.scenes.scene2d.Stage;
 import com.distrinctrel.game.discintrel.Service.DistcintrelService;
 
 
-public class  DistrinctrelController extends DistcintrelService {
+public class  DistrinctrelController extends DistcintrelService implements ApplicationListener{
     public DistcintrelService distrinctrelService=new DistcintrelService();
-    DistrinctrelController(DistcintrelService distrinctrelService){
+    public DistrinctrelController(DistcintrelService distrinctrelService){
         this.distrinctrelService=distrinctrelService;
     }
-//    public void updatelogic(float delta);
+
+    public DistrinctrelController() {
+
+    }
+
+    //    public void updatelogic(float delta);
     @Override
     public void create(){
         distrinctrelService.create();

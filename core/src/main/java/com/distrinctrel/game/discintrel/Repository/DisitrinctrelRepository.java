@@ -12,21 +12,6 @@ import com.distrinctrel.game.discintrel.entity.DisitrinctEntity;
 
 import javax.swing.*;
 
-//import static com.libgdx.discintrel.Main.MainApp.entity;
-
-
-//package Repository;
-//
-//
-//import entity.DisitrinctEntity;
-//import javafx.scene.input.KeyCode;
-//import javafx.scene.shape.Rectangle;
-//import javafx.scene.text.Text;
-//import javafx.stage.Stage;
-//
-//import java.net.URL;
-//import java.util.HashSet;
-//import java.util.Set;
 public interface DisitrinctrelRepository  {
 
     public DisitrinctEntity entity = new DisitrinctEntity();
