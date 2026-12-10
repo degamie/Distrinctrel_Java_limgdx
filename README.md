@@ -41,5 +41,6 @@ Useful Gradle tasks and flags:
 Note that most tasks that are not specific to a single project can be run with `name:` prefix, where the `name` should be replaced with the ID of a specific project.
 For example, `core:clean` removes `build` folder only from the `core` project.
 
-Game Preview:
-[https://drive.google.com/file/d/1l9g4-1KZoaPj1hBt-8xX-Y956Bgz1ruY/view?usp=sharing](https://www.linkedin.com/feed/update/urn:li:activity:7462530045476122624/)
+Game Preview:<img width="1920" height="1006" alt="Distrinctrel" src="https://github.com/user-attachments/assets/c682d9ba-dfb2-4d64-8632-35678963b1bb" />
+
+(https://www.linkedin.com/feed/update/urn:li:activity:7462530045476122624/)
