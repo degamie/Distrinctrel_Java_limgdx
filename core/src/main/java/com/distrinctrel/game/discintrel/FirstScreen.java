@@ -1,10 +1,13 @@
+//WID(10/12/2026)(Distrinctrel(FirstScreen))
 package com.distrinctrel.game.discintrel;
 
 import com.badlogic.gdx.Screen;
 
 /** First screen of the application. Displayed after the application is created. */
-public class FirstScreen implements Screen {
+public class FirstScreen  extends Main implements Screen{
+    Main main;
     public FirstScreen() {
+        main.create();
     }
 
     @Override
