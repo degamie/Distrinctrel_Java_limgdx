@@ -9,16 +9,18 @@ import com.distrinctrel.game.discintrel.Controller.DistrinctrelController;
 
 /** {@link com.badlogic.gdx.ApplicationListener} implementation shared by all platforms. */
 //public class Main extends Game   {
-public class Main extends ApplicationAdapter{
-//public class Main extends DistrinctrelController{
+//public class Main extends ApplicationAdapter{
+public class Main extends DistrinctrelController{
     DistrinctrelController controller;
 //    public Main(){
 //        this.controller=controller;
 //    }
 
 //    DistcintrelController.create();
-    @Override
+//    @Override
     public void create() {
+        controller=new DistrinctrelController();
+        controller.init();
         controller.create();
     }
 //        setScreen(new FirstScreen());
@@ -31,9 +33,9 @@ public class Main extends ApplicationAdapter{
         controller.updateLogic(delta);
     }
 
-    public void nextLevel() {
-        controller.create();
-    }
+//    public void nextLevel() {
+//        controller.create();
+//    }
     @Override
     public void resize(int width, int height) {
         controller.resize(width,height);

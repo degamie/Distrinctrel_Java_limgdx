@@ -8,13 +8,13 @@ import com.distrinctrel.game.discintrel.Service.DistcintrelService;
 
 public class  DistrinctrelController extends DistcintrelService implements ApplicationListener{
     public DistcintrelService distrinctrelService=new DistcintrelService();
-    public DistrinctrelController(DistcintrelService distrinctrelService){
-        this.distrinctrelService=distrinctrelService;
-    }
-
-    public DistrinctrelController() {
-
-    }
+//    public DistrinctrelController(DistcintrelService distrinctrelService){
+//        this.distrinctrelService=distrinctrelService;
+//    }
+//
+//    public DistrinctrelController() {
+//
+//    }
 
     //    public void updatelogic(float delta);
     @Override

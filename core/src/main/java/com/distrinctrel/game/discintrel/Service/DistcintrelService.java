@@ -4,6 +4,7 @@ package com.distrinctrel.game.discintrel.Service;
 import com.badlogic.gdx.ApplicationListener;
 import com.badlogic.gdx.Gdx;
 import com.badlogic.gdx.Input.Keys;
+import com.badlogic.gdx.files.FileHandle;
 import com.badlogic.gdx.graphics.Color;
 import com.badlogic.gdx.graphics.GL20;
 import com.badlogic.gdx.graphics.OrthographicCamera;
@@ -19,15 +20,21 @@ import com.libgdx.discintrel.util.SfxManager;
 
 /** Main 2D game loop. All graphics and audio resources are created and
  * disposed on the LibGDX application thread. */
-public class DistcintrelService  extends Attributes implements ApplicationListener{
-   Attributes attributes=new Attributes();
+public class DistcintrelService implements ApplicationListener {
+    public FileHandle fileHandle;
+    public static final String BACKGROUND_PATH = "distrinctrel_background.jpeg";
+    public static final String SQUIRREL_PATH = "mdl/sprites/Squirel_img.png";
+    public static final String NUT_PATH = "mdl/sprites/nuts.jpg";
+
+    // Declare without instantiating until create() runs
+    private Attributes attributes;
 
     private static final int NUTS_TO_COLLECT = 5;
 
     private final SfxManager sfxManager = new SfxManager();
 
     public SpriteBatch batch;
-    public OrthographicCamera camera;
+    public OrthographicCamera camera=new OrthographicCamera();
     public Texture squirrelTexture;
     public Texture nutTexture;
     public Texture backgroundTexture;
@@ -41,17 +48,32 @@ public class DistcintrelService  extends Attributes implements ApplicationListen
     public int level = 1;
     public boolean finishLineVisible = false;
 
+    public DistcintrelService(OrthographicCamera camera) {
+        this.camera=camera;
+    }
+
+    public DistcintrelService() {
+    }
+
+    public void init() {
+        this.fileHandle = Gdx.files.internal(BACKGROUND_PATH);
+    }
+
     @Override
     public void create() {
+        // Safe to instantiate Attributes now that Gdx.files is initialized
+        attributes = new Attributes();
+        init();
+
         batch = new SpriteBatch();
         camera = new OrthographicCamera();
         font = new BitmapFont();
         font.setColor(Color.WHITE);
         font.getData().setScale(1.35f);
 
-        backgroundTexture = loadTexture(attributes.BACKGROUND_PATH);
-        squirrelTexture = loadTexture(attributes.SQUIRREL_PATH);
-        nutTexture = loadTexture(attributes.NUT_PATH);
+        backgroundTexture = loadTexture(BACKGROUND_PATH);
+        squirrelTexture = loadTexture(SQUIRREL_PATH);
+        nutTexture = loadTexture(NUT_PATH);
 
         backgroundSprite = new Sprite(backgroundTexture);
         squirrelSprite = new Sprite(squirrelTexture);

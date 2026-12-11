@@ -1,4 +1,4 @@
-//WID(10/12/2026)(Distrinctrel(FirstScreen))(Implementation)
+//WID(11/12/2026)(Distrinctrel(FirstScreen))(Implementation)
 package com.distrinctrel.game.discintrel;
 
 import com.badlogic.gdx.Screen;
@@ -26,6 +26,7 @@ public class FirstScreen  extends Main implements Screen{
         // In that case, we don't resize anything, and wait for the window to be a normal size before updating.
         if(width <= 0 || height <= 0) return;
 
+        main.resize(width,height);
         // Resize your screen here. The parameters represent the new window size.
     }
 
