@@ -1,4 +1,4 @@
-// WID (8/12/2026) - Districtrel(Service(class))(logic)
+// WID (14/12/2026) - Districtrel(Service(class))(logic)
 package com.distrinctrel.game.discintrel.Service;
 
 import com.badlogic.gdx.ApplicationListener;
@@ -33,7 +33,7 @@ public class DistcintrelService implements ApplicationListener {
 
     private final SfxManager sfxManager = new SfxManager();
 
-    public SpriteBatch batch;
+    public SpriteBatch batch=new SpriteBatch();
     public OrthographicCamera camera=new OrthographicCamera();
     public Texture squirrelTexture;
     public Texture nutTexture;
