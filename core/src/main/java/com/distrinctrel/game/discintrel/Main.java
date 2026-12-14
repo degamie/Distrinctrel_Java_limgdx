@@ -1,4 +1,4 @@
-//WID(10/12/2026)(Sarthak Mittal(Main app)
+//WID(14/12/2026)(Sarthak Mittal(Main app)
 package com.distrinctrel.game.discintrel;
 
 import com.badlogic.gdx.ApplicationAdapter;
@@ -33,9 +33,9 @@ public class Main extends DistrinctrelController{
         controller.updateLogic(delta);
     }
 
-//    public void nextLevel() {
-//        controller.create();
-//    }
+    public void nextLevel() {
+        controller.nextLevel();
+    }
     @Override
     public void resize(int width, int height) {
         controller.resize(width,height);
