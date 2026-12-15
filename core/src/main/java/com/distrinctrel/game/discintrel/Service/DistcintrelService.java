@@ -1,4 +1,4 @@
-// WID (14/12/2026) - Districtrel(Service(class))(logic)
+// WID (15/12/2026) - Districtrel(Service(class))(logic)
 package com.distrinctrel.game.discintrel.Service;
 
 import com.badlogic.gdx.ApplicationListener;
@@ -25,6 +25,9 @@ public class DistcintrelService implements ApplicationListener {
     public static final String BACKGROUND_PATH = "distrinctrel_background.jpeg";
     public static final String SQUIRREL_PATH = "mdl/sprites/Squirel_img.png";
     public static final String NUT_PATH = "mdl/sprites/nuts.jpg";
+    void setFileHandle(FileHandle fileHandle){
+        this.fileHandle=fileHandle;
+    }
 
     // Declare without instantiating until create() runs
     private Attributes attributes;
