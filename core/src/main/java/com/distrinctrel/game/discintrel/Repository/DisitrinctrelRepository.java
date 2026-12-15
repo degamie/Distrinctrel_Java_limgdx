@@ -1,4 +1,4 @@
-////WID(11/12/2026)(Sarthak Mittal)(Repository)
+///WID(15/12/2026)(Sarthak Mittal)(Repository)
 package com.distrinctrel.game.discintrel.Repository;
 
 import com.badlogic.gdx.math.Rectangle;
@@ -13,6 +13,7 @@ import com.distrinctrel.game.discintrel.entity.DisitrinctEntity;
 import javax.swing.*;
 
 public interface DisitrinctrelRepository  {
+    void updatebyentity(DisitrinctEntity entity);
     void setEntity(DisitrinctEntity entity);
 
     public DisitrinctEntity entity = new DisitrinctEntity();
