@@ -1,4 +1,4 @@
-//WID(10/12/2026)(Sarthak Mittal)(Degamiesign)(Attributes)
+//WID(16/12/2026)(Sarthak Mittal)(Degamiesign)(Attributes)
 package com.distrinctrel.game.discintrel.util;
 
 import com.badlogic.gdx.Gdx;
@@ -15,6 +15,7 @@ public class Attributes {
 
 
     Main main;
+    void setCamera(OrthographicCamera camera){this.camera=camera;}
     void setMain(Main main){this.main=main;}
 
     public SpriteBatch batch;
