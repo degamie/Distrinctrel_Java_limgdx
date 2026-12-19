@@ -1,4 +1,4 @@
-// WID (15/12/2026) - Districtrel(Service(class))(logic)
+// WID (16/12/2026) - Districtrel(Service(class))(logic)
 package com.distrinctrel.game.discintrel.Service;
 
 import com.badlogic.gdx.ApplicationListener;
@@ -22,6 +22,9 @@ import com.libgdx.discintrel.util.SfxManager;
  * disposed on the LibGDX application thread. */
 public class DistcintrelService implements ApplicationListener {
     public FileHandle fileHandle;
+    void setSquirrelPath(String SQUIRREL_PATH){
+        this.SQUIRREL_PATH=SQUIRREL_PATH;
+    }
     public static final String BACKGROUND_PATH = "distrinctrel_background.jpeg";
     public static final String SQUIRREL_PATH = "mdl/sprites/Squirel_img.png";
     public static final String NUT_PATH = "mdl/sprites/nuts.jpg";
