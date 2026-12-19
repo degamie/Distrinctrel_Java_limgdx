@@ -1,4 +1,4 @@
-// WID (16/12/2026) - Districtrel(Service(class))(logic)
+// WID (19/12/2026) - Districtrel(Service(class))(logic)
 package com.distrinctrel.game.discintrel.Service;
 
 import com.badlogic.gdx.ApplicationListener;
@@ -18,10 +18,21 @@ import com.badlogic.gdx.math.Vector2;
 import com.distrinctrel.game.discintrel.util.Attributes;
 import com.libgdx.discintrel.util.SfxManager;
 
+import java.io.File;
+
 /** Main 2D game loop. All graphics and audio resources are created and
  * disposed on the LibGDX application thread. */
 public class DistcintrelService implements ApplicationListener {
     public FileHandle fileHandle;
+    private FileHandle getfilehandle(FileHandle fileHandle) {
+        return fileHandle;
+    }
+    void updatefilehandle(FileHandle fileHandle){
+        getfilehandle(fileHandle)+setFileHandle(fileHandle)+1;
+    }
+
+
+
     void setSquirrelPath(String SQUIRREL_PATH){
         this.SQUIRREL_PATH=SQUIRREL_PATH;
     }
