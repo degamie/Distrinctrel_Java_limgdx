@@ -1,4 +1,4 @@
-///WID(19/12/2026)(Sarthak Mittal)(Repository)
+///WID(21/12/2026)(Sarthak Mittal)(Repository)(Update#squirel)
 package com.distrinctrel.game.discintrel.Repository;
 
 import com.badlogic.gdx.math.Rectangle;
@@ -13,6 +13,7 @@ import com.distrinctrel.game.discintrel.entity.DisitrinctEntity;
 import javax.swing.*;
 
 public interface DisitrinctrelRepository  {
+    void updatesquirel(Stage squirrel);
     void setsquirel(Stage squirrel);
     void existsbyentity(DisitrinctEntity entity);
     void updatebyentity(DisitrinctEntity entity);
