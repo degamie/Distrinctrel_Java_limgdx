@@ -1,4 +1,4 @@
-// WID (19/12/2026) - Districtrel(Service(class))(logic)
+// WID (22/12/2026) - Districtrel(Service(class))(Binding#fileHandle)
 package com.distrinctrel.game.discintrel.Service;
 
 import com.badlogic.gdx.ApplicationListener;
@@ -24,6 +24,9 @@ import java.io.File;
  * disposed on the LibGDX application thread. */
 public class DistcintrelService implements ApplicationListener {
     public FileHandle fileHandle;
+    void setfilehandle(FileHandle fileHandle){
+        this.fileHandle=fileHandle;
+    }
     private FileHandle getfilehandle(FileHandle fileHandle) {
         return fileHandle;
     }
