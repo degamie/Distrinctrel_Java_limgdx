@@ -1,4 +1,4 @@
-//WID(16/12/2026)(Sarthak Mittal)(Degamiesign)(Attributes)
+//WID(23/12/2026)(Sarthak Mittal)(Degamiesign)(Attributes)(Orthorgaphic Camera(Update)
 package com.distrinctrel.game.discintrel.util;
 
 import com.badlogic.gdx.Gdx;
@@ -11,6 +11,13 @@ import com.distrinctrel.game.discintrel.Main;
 import com.badlogic.gdx.Gdx.*;
 
 public class Attributes {
+    void updatebycamera(OrthographicCamera camera){
+        getcamera(camera)+setCamera(camera)+1;
+    }
+    private OrthographicCamera getcamera(OrthographicCamera camera) {
+        return camera;
+    }
+
 
 
 
