@@ -1,4 +1,4 @@
-// WID (22/12/2026) - Districtrel(Service(class))(Binding#fileHandle)
+// WID (23/12/2026) - Districtrel(Service(class))(Binding#applicationlistener)
 package com.distrinctrel.game.discintrel.Service;
 
 import com.badlogic.gdx.ApplicationListener;
@@ -23,7 +23,9 @@ import java.io.File;
 /** Main 2D game loop. All graphics and audio resources are created and
  * disposed on the LibGDX application thread. */
 public class DistcintrelService implements ApplicationListener {
+    ApplicationListener applicationListener;
     public FileHandle fileHandle;
+    void setapplicationlistener(ApplicationListener applicationListener){this.applicationListener=applicationListener;}
     void setfilehandle(FileHandle fileHandle){
         this.fileHandle=fileHandle;
     }
