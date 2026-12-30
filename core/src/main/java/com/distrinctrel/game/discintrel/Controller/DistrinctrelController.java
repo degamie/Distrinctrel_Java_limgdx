@@ -1,4 +1,4 @@
-// WID (9/12/2026) - Districtrel desktop game controller(Class)
+// WID (30/12/2026) - Districtrel desktop game controller(Class)(increaseLogic)
 package com.distrinctrel.game.discintrel.Controller;
 
 import com.badlogic.gdx.ApplicationListener;
@@ -7,6 +7,9 @@ import com.distrinctrel.game.discintrel.Service.DistcintrelService;
 
 
 public class  DistrinctrelController extends DistcintrelService implements ApplicationListener{
+    void increaselogic(float delta){
+        delta+=updateLogic(1);
+    }
     public DistcintrelService distrinctrelService=new DistcintrelService();
 //    public DistrinctrelController(DistcintrelService distrinctrelService){
 //        this.distrinctrelService=distrinctrelService;
