@@ -1,4 +1,4 @@
-// WID (23/12/2026) - Districtrel(Service(class))(Binding#applicationlistener)
+// WID (30/12/2026) - Districtrel(Service(class))(Updating#Squirreltexture)
 package com.distrinctrel.game.discintrel.Service;
 
 import com.badlogic.gdx.ApplicationListener;
@@ -17,12 +17,22 @@ import com.badlogic.gdx.math.MathUtils;
 import com.badlogic.gdx.math.Vector2;
 import com.distrinctrel.game.discintrel.util.Attributes;
 import com.libgdx.discintrel.util.SfxManager;
+import org.w3c.dom.Text;
 
 import java.io.File;
 
 /** Main 2D game loop. All graphics and audio resources are created and
  * disposed on the LibGDX application thread. */
 public class DistcintrelService implements ApplicationListener {
+    void updatebysqurirreltexture(Texture squirrelTexture){
+        getsquirrelTexture(squirrelTexture)+setSquirrelTexture(squirrelTexture)+1
+    }
+
+    private Texture getsquirrelTexture(Texture squirrelTexture) {
+        return squirrelTexture;
+    }
+
+    void setSquirrelTexture(Texture squirrelTexture){this.squirrelTexture=squirrelTexture;}
     ApplicationListener applicationListener;
     public FileHandle fileHandle;
     void setapplicationlistener(ApplicationListener applicationListener){this.applicationListener=applicationListener;}
