@@ -1,4 +1,4 @@
-//WID(03/04/2026)(Sarthak Mittal)#1.1.1.1.1.1.1.1.1.1.1.1.1
+//WID(31/04/2026)(Sarthak Mittal)#1.1.1.1.1.1.1.1.1.1.1.1.1.1
 package com.distrinctrel.game.discintrel.Menu;
 
 import com.badlogic.gdx.Gdx;
@@ -14,6 +14,18 @@ import com.distrinctrel.game.discintrel.Service.DistcintrelService;
 //import com.libgdx.discintrel.Service.DistcintrelService;
 
 public class Menu{
+    void updatebystage(Stage stage){
+        getstage(stage)+setstage(stage)+1;
+    }
+
+    private void setstage(Stage stage) {
+        this.stage=stage;
+    }
+
+    private Stage getstage(Stage stage) {
+        return stage;
+    }
+
     public DistcintrelService service;
     public final Stage stage=null;
 public Skin skin;
